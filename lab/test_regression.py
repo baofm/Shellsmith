@@ -201,3 +201,57 @@ class ReleaseRegression(unittest.TestCase):
             self.assertEqual(device.crash_reason("test.app"), "Java 崩溃")
             self.assertEqual(device.crash_reason("test.other"), "AndroidX 初始化类型错误")
             self.assertIsNone(device.crash_reason("test"))
+
+    def test_源码回归拒绝缺项且不允许本地执行(self):
+        with patch.dict(os.environ, GITHUB_ACTIONS="false"):
+            with self.assertRaisesRegex(RuntimeError, "GitHub"):
+                lab.source_compat()
+        rows = {pkg: dict.fromkeys(("build", *lab.VARIANTS), lab.PASS) for pkg in lab.COMPAT}
+        summary = self.root / "summary.md"
+        with patch.dict(os.environ, GITHUB_STEP_SUMMARY=str(summary), GITHUB_SHA="a" * 40), \
+                patch.object(lab, "run_shard", return_value=rows):
+            lab.source_compat()
+            del rows[lab.COMPAT[-1]]["protected"]
+            with self.assertRaises(SystemExit):
+                lab.source_compat()
+            self.assertIn(lab.MISSING, summary.read_text())
+
+    def test_崩溃分类只返回公开的诊断(self):
+        with patch.dict(os.environ, LAB_DATA=str(self.root), LAB_BUNDLE=str(self.root)):
+            import device
+        for marker, reason in [("GeneratedComponent", "依赖注入初始化失败"),
+                               ("SQLiteException: no such table: private", "数据库表缺失"),
+                               ("NoClassDefFoundError", "类加载失败"),
+                               ("UnsatisfiedLinkError", "原生库加载失败")]:
+            log = "FATAL EXCEPTION: main\nProcess: test.app, PID: 2\n" + marker
+            with patch.object(device, "adb", return_value=log):
+                self.assertEqual(device.crash_reason("test.app"), reason)
+                self.assertIn(reason, lab.REASONS)
+
+    def test_已知对照失败必须同阶段同原因且构建成功(self):
+        for pkg, (stage, reason) in lab.CONTROL_FAILURES.items():
+            row = dict.fromkeys(lab.VARIANTS, stage)
+            row.update(build=lab.PASS, reasons=dict.fromkeys(lab.VARIANTS, reason))
+            self.assertEqual(lab.source_verdict(pkg, row), "与原包一致（运行失败）")
+            self.assertEqual(lab.source_verdict(self.pkg, row), "失败")
+            for changed in [dict(build="加固"), dict(protected="二次冷启"),
+                            dict(reasons={}), dict(reasons=dict(row["reasons"], baseline="类加载失败"))]:
+                self.assertEqual(lab.source_verdict(pkg, {**row, **changed}), "失败")
+            self.record = row
+            for shard in lab.shards(self.apps):
+                self.write(shard)
+            self.assertFalse(self.report()["all_passed"])
+
+    def test_二次冷启等待主进程子进程和窗口退出(self):
+        with patch.dict(os.environ, LAB_DATA=str(self.root), LAB_BUNDLE=str(self.root)):
+            import device
+        home = "Window{123 u0 launcher/.Home}"
+        ps = "NAME\ninit\n"
+        with patch.object(device, "shell", side_effect=["", "", ps + "test.app", ps + "test.app:worker", ps, ps]), \
+                patch.object(device, "focus", side_effect=[home, home, "Window{123 u0 test.app/.Main}", home]), \
+                patch("time.sleep"):
+            device.stop_for_cold_start("test.app")
+        for state in ("", ps + "test.app"):
+            with patch.object(device, "shell", return_value=state), patch.object(device, "focus", return_value=home), \
+                    patch("time.sleep"), self.assertRaises(device.Observation):
+                device.stop_for_cold_start("test.app")

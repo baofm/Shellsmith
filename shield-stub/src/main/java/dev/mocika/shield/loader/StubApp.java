@@ -3,6 +3,7 @@ package dev.mocika.shield.loader;
 import android.app.Application;
 import android.content.ComponentCallbacks;
 import android.content.Context;
+import android.content.ContextWrapper;
 import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
@@ -129,7 +130,7 @@ public class StubApp extends Application {
             // ContentProvider/宿主 Application.onCreate 之前写入新缓存并注册路由。
             ARouterCompat.prepareARouterRouteMap(this);
             if (startupProfiler != null) startupProfiler.stage("routes", 0, 0);
-            realApp = makeRealApp(loader, base);
+            attachRealApp(loader, base);
             TheRouterCompat.prepare(this);
             if (startupProfiler != null) startupProfiler.stage("application_attach", 0, 0);
         } catch (Exception e) {
@@ -203,7 +204,7 @@ public class StubApp extends Application {
 
     @Override
     public Context getApplicationContext() {
-        // Provider 先于 onCreate 安装。框架完成应用引用切换前，保持 Application 上下文稳定。
+        // 框架会在 onCreate 之前安装 Provider。Hilt 需要宿主自身的组件接口。
         return applicationReady ? realApp : this;
     }
 
@@ -230,7 +231,7 @@ public class StubApp extends Application {
         throw new NoSuchFieldException(name);
     }
 
-    private Application makeRealApp(ClassLoader cl, Context base) throws Exception {
+    private void attachRealApp(ClassLoader cl, Context base) throws Exception {
         String name = getRealAppName();
         Application app;
         if (componentFactoryActive) {
@@ -240,8 +241,14 @@ public class StubApp extends Application {
         }
         Method attach = Application.class.getDeclaredMethod("attach", Context.class);
         attach.setAccessible(true);
-        attach.invoke(app, base);
-        return app;
+        // 复用入口的 ContextWrapper。自定义上下文仍接收框架原始的 base。
+        boolean standard = app.getClass().getMethod("getApplicationContext")
+                .getDeclaringClass() == ContextWrapper.class;
+        // 没有自定义 Application 的包无需代理宿主接口，保留框架的原始上下文。
+        attach.invoke(app, standard && app.getClass() != Application.class ? this : base);
+        realApp = app;
+        // 自定义实现可能返回语言配置 Context。AndroidX 在 Provider 阶段仍需要 Application。
+        applicationReady = standard;
     }
 
     private String getRealAppName() {

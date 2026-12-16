@@ -274,11 +274,59 @@ def crash_reason(pkg):
     for trace in reversed(log.split("FATAL EXCEPTION:")[1:]):
         if not re.search(r"Process: " + re.escape(pkg) + r"(?::[\w.]+)?, PID: \d+", trace):
             continue
+        if os.getenv("SHARD") == "35-source":
+            # 仅输出固定归因标签，不传出异常正文、路径、类名或堆栈。
+            markers = {
+                "Unable to instantiate application": "创建应用", "Unable to get provider": "创建提供器",
+                "Unable to start activity": "启动活动", "Unable to create application": "初始化应用",
+                "Unable to resume activity": "返回活动", "Thread-": "子线程", "SQLite": "数据库",
+                "Resources$NotFoundException": "资源缺失", "FileNotFoundException": "文件缺失",
+                "IllegalStateException": "状态异常", "SecurityException": "权限异常",
+                "ClassCastException": "类型转换", "ConcurrentModificationException": "并发修改",
+                "IllegalArgumentException": "参数异常", "IndexOutOfBoundsException": "索引越界",
+                "NullPointerException": "空引用", "NoSuchMethod": "方法缺失", "IOException": "读写异常",
+                "VerifyError": "字节码校验", "ZipException": "归档异常", "StackOverflowError": "栈溢出",
+                "OutOfMemoryError": "内存不足", "CalledFromWrongThreadException": "界面线程错误",
+                "ExceptionInInitializerError": "静态初始化", "ArithmeticException": "算术异常",
+                "java.lang.RuntimeException: init": "运行时初始化", "FileLock": "文件锁",
+                "android.app.ContextImpl": "系统上下文", "android.app.Application": "应用上下文",
+                "android.widget.": "系统控件", "android.view.": "视图", "android.text.": "文本",
+                "java.util.TimSort": "排序", "java.util.ArrayList": "数组列表",
+                pkg + ".MainActivity": "主活动",
+                "android.app.ActivityThread.handleBindApplication": "绑定应用",
+                "androidx.startup.": "组件初始化", "android.os.Handler": "消息处理",
+                "Unable to create service": "服务初始化", "java.lang.String cannot be cast": "字符串转换",
+            }
+            print("崩溃特征", pkg, [value for key, value in markers.items() if key in trace], flush=True)
         if "androidx.startup.InitializationProvider" in trace and "ClassCastException" in trace:
             return "AndroidX 初始化类型错误"
+        if "GeneratedComponent" in trace or "dagger.hilt." in trace:
+            return "依赖注入初始化失败"
+        if "SQLiteException" in trace and "no such table" in trace:
+            return "数据库表缺失"
+        if "UnsatisfiedLinkError" in trace:
+            return "原生库加载失败"
+        if "ClassNotFoundException" in trace or "NoClassDefFoundError" in trace:
+            return "类加载失败"
         return "Java 崩溃"
     if f">>> {pkg} <<<" in log:
         return "Native 崩溃"
+
+
+def stop_for_cold_start(pkg):
+    # 先回到桌面，让前台窗口完成切换。强停命令返回不代表旧进程已退出。
+    shell("input", "keyevent", "KEYCODE_HOME")
+    time.sleep(1)
+    shell("am", "force-stop", pkg)
+    for _ in range(10):
+        processes = shell("ps", "-A", "-o", "NAME").splitlines()
+        current = focus()
+        if (processes and processes[0].strip() == "NAME"
+                and not any(name.strip().split(":")[0] == pkg for name in processes)
+                and " u0 " in current and f" u0 {pkg}/" not in current and not dialog_action(current)):
+            return
+        time.sleep(0.5)
+    raise Observation("旧进程或窗口未退出")
 
 
 def test_one(path, expected, pkg, activity, result):
@@ -308,7 +356,7 @@ def test_one(path, expected, pkg, activity, result):
             shell("input", "keyevent", "KEYCODE_HOME")
             time.sleep(1)
         elif step == "二次冷启":
-            shell("am", "force-stop", pkg)
+            stop_for_cold_start(pkg)
         launch = shell("am", "start", "-W", "-n", "'" + component + "'")
         if not re.search(r"^Status: ok$", launch, re.M):
             raise Observation("启动命令未成功")
