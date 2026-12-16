@@ -5521,7 +5521,1880 @@
           "其他": 0
         }
       }
+    },
+    {
+      "date": "2026-12-16",
+      "collected_at": "2026-12-16T12:05:01.297152Z",
+      "repository": {
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 0
+      },
+      "traffic": {
+        "window_days": 14,
+        "available": false,
+        "views": null,
+        "unique_visitors": null,
+        "clones": null,
+        "unique_cloners": null
+      },
+      "usage": {
+        "available": true,
+        "active_devices": 15,
+        "latest_complete_date": "2026-12-15",
+        "app_starts": 402,
+        "protect_successes": 243,
+        "protect_failures": 27,
+        "trend": [
+          {
+            "usage_date": "2026-12-02",
+            "active_devices": 10,
+            "app_starts": 17,
+            "protect_successes": 11,
+            "protect_failures": 9,
+            "sign_successes": 24,
+            "date": "2026-12-02"
+          },
+          {
+            "usage_date": "2026-12-03",
+            "active_devices": 14,
+            "app_starts": 28,
+            "protect_successes": 17,
+            "protect_failures": 0,
+            "sign_successes": 18,
+            "date": "2026-12-03"
+          },
+          {
+            "usage_date": "2026-12-04",
+            "active_devices": 13,
+            "app_starts": 31,
+            "protect_successes": 18,
+            "protect_failures": 0,
+            "sign_successes": 19,
+            "date": "2026-12-04"
+          },
+          {
+            "usage_date": "2026-12-05",
+            "active_devices": 3,
+            "app_starts": 6,
+            "protect_successes": 8,
+            "protect_failures": 0,
+            "sign_successes": 7,
+            "date": "2026-12-05"
+          },
+          {
+            "usage_date": "2026-12-06",
+            "active_devices": 5,
+            "app_starts": 7,
+            "protect_successes": 8,
+            "protect_failures": 1,
+            "sign_successes": 8,
+            "date": "2026-12-06"
+          },
+          {
+            "usage_date": "2026-12-07",
+            "active_devices": 12,
+            "app_starts": 22,
+            "protect_successes": 10,
+            "protect_failures": 5,
+            "sign_successes": 9,
+            "date": "2026-12-07"
+          },
+          {
+            "usage_date": "2026-12-08",
+            "active_devices": 18,
+            "app_starts": 35,
+            "protect_successes": 28,
+            "protect_failures": 0,
+            "sign_successes": 27,
+            "date": "2026-12-08"
+          },
+          {
+            "usage_date": "2026-12-09",
+            "active_devices": 34,
+            "app_starts": 56,
+            "protect_successes": 29,
+            "protect_failures": 0,
+            "sign_successes": 19,
+            "date": "2026-12-09"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "active_devices": 22,
+            "app_starts": 38,
+            "protect_successes": 17,
+            "protect_failures": 4,
+            "sign_successes": 14,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-11",
+            "active_devices": 28,
+            "app_starts": 62,
+            "protect_successes": 33,
+            "protect_failures": 4,
+            "sign_successes": 34,
+            "date": "2026-12-11"
+          },
+          {
+            "usage_date": "2026-12-12",
+            "active_devices": 20,
+            "app_starts": 36,
+            "protect_successes": 22,
+            "protect_failures": 1,
+            "sign_successes": 24,
+            "date": "2026-12-12"
+          },
+          {
+            "usage_date": "2026-12-13",
+            "active_devices": 6,
+            "app_starts": 10,
+            "protect_successes": 6,
+            "protect_failures": 1,
+            "sign_successes": 2,
+            "date": "2026-12-13"
+          },
+          {
+            "usage_date": "2026-12-14",
+            "active_devices": 18,
+            "app_starts": 33,
+            "protect_successes": 23,
+            "protect_failures": 0,
+            "sign_successes": 16,
+            "date": "2026-12-14"
+          },
+          {
+            "usage_date": "2026-12-15",
+            "active_devices": 15,
+            "app_starts": 21,
+            "protect_successes": 13,
+            "protect_failures": 2,
+            "sign_successes": 11,
+            "date": "2026-12-15"
+          }
+        ],
+        "version_breakdown_available": true,
+        "version_trend": [
+          {
+            "usage_date": "2026-12-02",
+            "app_version": "1.11.0",
+            "active_devices": 3,
+            "app_starts": 3,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-02"
+          },
+          {
+            "usage_date": "2026-12-02",
+            "app_version": "1.12.0",
+            "active_devices": 4,
+            "app_starts": 6,
+            "protect_starts": 17,
+            "protect_successes": 8,
+            "protect_failures": 9,
+            "sign_successes": 20,
+            "sign_failures": 0,
+            "date": "2026-12-02"
+          },
+          {
+            "usage_date": "2026-12-02",
+            "app_version": "1.5.0",
+            "active_devices": 4,
+            "app_starts": 8,
+            "protect_starts": 3,
+            "protect_successes": 3,
+            "protect_failures": 0,
+            "sign_successes": 4,
+            "sign_failures": 0,
+            "date": "2026-12-02"
+          },
+          {
+            "usage_date": "2026-12-03",
+            "app_version": "1.11.0",
+            "active_devices": 4,
+            "app_starts": 6,
+            "protect_starts": 2,
+            "protect_successes": 2,
+            "protect_failures": 0,
+            "sign_successes": 3,
+            "sign_failures": 1,
+            "date": "2026-12-03"
+          },
+          {
+            "usage_date": "2026-12-03",
+            "app_version": "1.12.0",
+            "active_devices": 6,
+            "app_starts": 15,
+            "protect_starts": 10,
+            "protect_successes": 10,
+            "protect_failures": 0,
+            "sign_successes": 10,
+            "sign_failures": 0,
+            "date": "2026-12-03"
+          },
+          {
+            "usage_date": "2026-12-03",
+            "app_version": "1.3.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-03"
+          },
+          {
+            "usage_date": "2026-12-03",
+            "app_version": "1.4.0-alpha.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-03"
+          },
+          {
+            "usage_date": "2026-12-03",
+            "app_version": "1.5.0",
+            "active_devices": 5,
+            "app_starts": 5,
+            "protect_starts": 3,
+            "protect_successes": 3,
+            "protect_failures": 0,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-12-03"
+          },
+          {
+            "usage_date": "2026-12-04",
+            "app_version": "1.11.0",
+            "active_devices": 3,
+            "app_starts": 3,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-04"
+          },
+          {
+            "usage_date": "2026-12-04",
+            "app_version": "1.12.0",
+            "active_devices": 9,
+            "app_starts": 24,
+            "protect_starts": 14,
+            "protect_successes": 14,
+            "protect_failures": 0,
+            "sign_successes": 15,
+            "sign_failures": 0,
+            "date": "2026-12-04"
+          },
+          {
+            "usage_date": "2026-12-04",
+            "app_version": "1.3.0",
+            "active_devices": 2,
+            "app_starts": 2,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-04"
+          },
+          {
+            "usage_date": "2026-12-04",
+            "app_version": "1.4.0-alpha.1",
+            "active_devices": 1,
+            "app_starts": 0,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-04"
+          },
+          {
+            "usage_date": "2026-12-04",
+            "app_version": "1.5.0",
+            "active_devices": 2,
+            "app_starts": 2,
+            "protect_starts": 2,
+            "protect_successes": 2,
+            "protect_failures": 0,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-04"
+          },
+          {
+            "usage_date": "2026-12-05",
+            "app_version": "1.11.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-05"
+          },
+          {
+            "usage_date": "2026-12-05",
+            "app_version": "1.12.0",
+            "active_devices": 1,
+            "app_starts": 3,
+            "protect_starts": 6,
+            "protect_successes": 6,
+            "protect_failures": 0,
+            "sign_successes": 6,
+            "sign_failures": 0,
+            "date": "2026-12-05"
+          },
+          {
+            "usage_date": "2026-12-05",
+            "app_version": "1.5.0",
+            "active_devices": 1,
+            "app_starts": 2,
+            "protect_starts": 2,
+            "protect_successes": 2,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-05"
+          },
+          {
+            "usage_date": "2026-12-06",
+            "app_version": "1.3.0",
+            "active_devices": 2,
+            "app_starts": 4,
+            "protect_starts": 8,
+            "protect_successes": 7,
+            "protect_failures": 1,
+            "sign_successes": 7,
+            "sign_failures": 0,
+            "date": "2026-12-06"
+          },
+          {
+            "usage_date": "2026-12-06",
+            "app_version": "1.4.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-06"
+          },
+          {
+            "usage_date": "2026-12-06",
+            "app_version": "1.5.0",
+            "active_devices": 2,
+            "app_starts": 2,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-06"
+          },
+          {
+            "usage_date": "2026-12-07",
+            "app_version": "1.11.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-07"
+          },
+          {
+            "usage_date": "2026-12-07",
+            "app_version": "1.12.0",
+            "active_devices": 6,
+            "app_starts": 11,
+            "protect_starts": 8,
+            "protect_successes": 5,
+            "protect_failures": 2,
+            "sign_successes": 4,
+            "sign_failures": 0,
+            "date": "2026-12-07"
+          },
+          {
+            "usage_date": "2026-12-07",
+            "app_version": "1.5.0",
+            "active_devices": 5,
+            "app_starts": 9,
+            "protect_starts": 8,
+            "protect_successes": 5,
+            "protect_failures": 3,
+            "sign_successes": 5,
+            "sign_failures": 0,
+            "date": "2026-12-07"
+          },
+          {
+            "usage_date": "2026-12-07",
+            "app_version": "1.8.4",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-07"
+          },
+          {
+            "usage_date": "2026-12-08",
+            "app_version": "1.10.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-08"
+          },
+          {
+            "usage_date": "2026-12-08",
+            "app_version": "1.11.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-08"
+          },
+          {
+            "usage_date": "2026-12-08",
+            "app_version": "1.12.0",
+            "active_devices": 11,
+            "app_starts": 23,
+            "protect_starts": 25,
+            "protect_successes": 20,
+            "protect_failures": 0,
+            "sign_successes": 22,
+            "sign_failures": 0,
+            "date": "2026-12-08"
+          },
+          {
+            "usage_date": "2026-12-08",
+            "app_version": "1.3.0",
+            "active_devices": 1,
+            "app_starts": 2,
+            "protect_starts": 2,
+            "protect_successes": 2,
+            "protect_failures": 0,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-08"
+          },
+          {
+            "usage_date": "2026-12-08",
+            "app_version": "1.4.0-alpha.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-08"
+          },
+          {
+            "usage_date": "2026-12-08",
+            "app_version": "1.5.0",
+            "active_devices": 5,
+            "app_starts": 7,
+            "protect_starts": 6,
+            "protect_successes": 6,
+            "protect_failures": 0,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-12-08"
+          },
+          {
+            "usage_date": "2026-12-09",
+            "app_version": "1.12.0",
+            "active_devices": 8,
+            "app_starts": 9,
+            "protect_starts": 11,
+            "protect_successes": 11,
+            "protect_failures": 0,
+            "sign_successes": 8,
+            "sign_failures": 0,
+            "date": "2026-12-09"
+          },
+          {
+            "usage_date": "2026-12-09",
+            "app_version": "1.12.1",
+            "active_devices": 4,
+            "app_starts": 6,
+            "protect_starts": 6,
+            "protect_successes": 6,
+            "protect_failures": 0,
+            "sign_successes": 6,
+            "sign_failures": 0,
+            "date": "2026-12-09"
+          },
+          {
+            "usage_date": "2026-12-09",
+            "app_version": "1.4.0-alpha.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-09"
+          },
+          {
+            "usage_date": "2026-12-09",
+            "app_version": "1.4.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-09"
+          },
+          {
+            "usage_date": "2026-12-09",
+            "app_version": "1.4.2",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 9,
+            "protect_successes": 9,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-09"
+          },
+          {
+            "usage_date": "2026-12-09",
+            "app_version": "1.5.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-09"
+          },
+          {
+            "usage_date": "2026-12-09",
+            "app_version": "1.7.0",
+            "active_devices": 20,
+            "app_starts": 37,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 4,
+            "sign_failures": 0,
+            "date": "2026-12-09"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.12.0",
+            "active_devices": 6,
+            "app_starts": 6,
+            "protect_starts": 4,
+            "protect_successes": 3,
+            "protect_failures": 1,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.12.1",
+            "active_devices": 5,
+            "app_starts": 9,
+            "protect_starts": 3,
+            "protect_successes": 3,
+            "protect_failures": 0,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.3.0",
+            "active_devices": 2,
+            "app_starts": 2,
+            "protect_starts": 2,
+            "protect_successes": 2,
+            "protect_failures": 0,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.4.2",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.4.3",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.5.0",
+            "active_devices": 6,
+            "app_starts": 8,
+            "protect_starts": 10,
+            "protect_successes": 7,
+            "protect_failures": 3,
+            "sign_successes": 6,
+            "sign_failures": 0,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.7.0",
+            "active_devices": 5,
+            "app_starts": 11,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-11",
+            "app_version": "1.12.1",
+            "active_devices": 3,
+            "app_starts": 2,
+            "protect_starts": 5,
+            "protect_successes": 5,
+            "protect_failures": 0,
+            "sign_successes": 5,
+            "sign_failures": 0,
+            "date": "2026-12-11"
+          },
+          {
+            "usage_date": "2026-12-11",
+            "app_version": "1.3.0",
+            "active_devices": 2,
+            "app_starts": 9,
+            "protect_starts": 9,
+            "protect_successes": 8,
+            "protect_failures": 0,
+            "sign_successes": 8,
+            "sign_failures": 0,
+            "date": "2026-12-11"
+          },
+          {
+            "usage_date": "2026-12-11",
+            "app_version": "1.7.0",
+            "active_devices": 23,
+            "app_starts": 51,
+            "protect_starts": 25,
+            "protect_successes": 20,
+            "protect_failures": 4,
+            "sign_successes": 21,
+            "sign_failures": 1,
+            "date": "2026-12-11"
+          },
+          {
+            "usage_date": "2026-12-12",
+            "app_version": "1.12.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-12"
+          },
+          {
+            "usage_date": "2026-12-12",
+            "app_version": "1.3.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-12"
+          },
+          {
+            "usage_date": "2026-12-12",
+            "app_version": "1.4.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-12"
+          },
+          {
+            "usage_date": "2026-12-12",
+            "app_version": "1.5.0",
+            "active_devices": 1,
+            "app_starts": 2,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-12"
+          },
+          {
+            "usage_date": "2026-12-12",
+            "app_version": "1.7.0",
+            "active_devices": 16,
+            "app_starts": 31,
+            "protect_starts": 20,
+            "protect_successes": 19,
+            "protect_failures": 1,
+            "sign_successes": 22,
+            "sign_failures": 0,
+            "date": "2026-12-12"
+          },
+          {
+            "usage_date": "2026-12-13",
+            "app_version": "1.12.1",
+            "active_devices": 2,
+            "app_starts": 5,
+            "protect_starts": 2,
+            "protect_successes": 2,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-13"
+          },
+          {
+            "usage_date": "2026-12-13",
+            "app_version": "1.3.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 2,
+            "protect_successes": 1,
+            "protect_failures": 1,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-13"
+          },
+          {
+            "usage_date": "2026-12-13",
+            "app_version": "1.4.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-13"
+          },
+          {
+            "usage_date": "2026-12-13",
+            "app_version": "1.5.0",
+            "active_devices": 2,
+            "app_starts": 3,
+            "protect_starts": 3,
+            "protect_successes": 3,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-13"
+          },
+          {
+            "usage_date": "2026-12-14",
+            "app_version": "1.10.1",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-14"
+          },
+          {
+            "usage_date": "2026-12-14",
+            "app_version": "1.12.0",
+            "active_devices": 2,
+            "app_starts": 2,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-14"
+          },
+          {
+            "usage_date": "2026-12-14",
+            "app_version": "1.12.1",
+            "active_devices": 7,
+            "app_starts": 13,
+            "protect_starts": 10,
+            "protect_successes": 10,
+            "protect_failures": 0,
+            "sign_successes": 10,
+            "sign_failures": 0,
+            "date": "2026-12-14"
+          },
+          {
+            "usage_date": "2026-12-14",
+            "app_version": "1.4.1",
+            "active_devices": 2,
+            "app_starts": 3,
+            "protect_starts": 3,
+            "protect_successes": 3,
+            "protect_failures": 0,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-12-14"
+          },
+          {
+            "usage_date": "2026-12-14",
+            "app_version": "1.5.0",
+            "active_devices": 8,
+            "app_starts": 14,
+            "protect_starts": 11,
+            "protect_successes": 10,
+            "protect_failures": 0,
+            "sign_successes": 3,
+            "sign_failures": 0,
+            "date": "2026-12-14"
+          },
+          {
+            "usage_date": "2026-12-15",
+            "app_version": "1.12.1",
+            "active_devices": 3,
+            "app_starts": 4,
+            "protect_starts": 3,
+            "protect_successes": 3,
+            "protect_failures": 0,
+            "sign_successes": 2,
+            "sign_failures": 0,
+            "date": "2026-12-15"
+          },
+          {
+            "usage_date": "2026-12-15",
+            "app_version": "1.12.2",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 0,
+            "protect_successes": 0,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-15"
+          },
+          {
+            "usage_date": "2026-12-15",
+            "app_version": "1.4.0",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-15"
+          },
+          {
+            "usage_date": "2026-12-15",
+            "app_version": "1.4.2",
+            "active_devices": 2,
+            "app_starts": 2,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 1,
+            "sign_failures": 0,
+            "date": "2026-12-15"
+          },
+          {
+            "usage_date": "2026-12-15",
+            "app_version": "1.4.3",
+            "active_devices": 1,
+            "app_starts": 1,
+            "protect_starts": 1,
+            "protect_successes": 1,
+            "protect_failures": 0,
+            "sign_successes": 0,
+            "sign_failures": 0,
+            "date": "2026-12-15"
+          },
+          {
+            "usage_date": "2026-12-15",
+            "app_version": "1.5.0",
+            "active_devices": 8,
+            "app_starts": 12,
+            "protect_starts": 9,
+            "protect_successes": 7,
+            "protect_failures": 2,
+            "sign_successes": 7,
+            "sign_failures": 0,
+            "date": "2026-12-15"
+          }
+        ],
+        "failure_breakdown_available": true,
+        "failure_breakdown": [
+          {
+            "usage_date": "2026-12-02",
+            "app_version": "1.12.0",
+            "operation": "protect",
+            "stage": "dex_runtime",
+            "count": 1,
+            "date": "2026-12-02"
+          },
+          {
+            "usage_date": "2026-12-02",
+            "app_version": "1.12.0",
+            "operation": "protect",
+            "stage": "manifest",
+            "count": 8,
+            "date": "2026-12-02"
+          },
+          {
+            "usage_date": "2026-12-03",
+            "app_version": "1.11.0",
+            "operation": "sign",
+            "stage": "execute",
+            "count": 1,
+            "date": "2026-12-03"
+          },
+          {
+            "usage_date": "2026-12-07",
+            "app_version": "1.12.0",
+            "operation": "protect",
+            "stage": "manifest",
+            "count": 2,
+            "date": "2026-12-07"
+          },
+          {
+            "usage_date": "2026-12-07",
+            "app_version": "1.5.0",
+            "operation": "protect",
+            "stage": "manifest",
+            "count": 3,
+            "date": "2026-12-07"
+          },
+          {
+            "usage_date": "2026-12-08",
+            "app_version": "1.12.0",
+            "operation": "task",
+            "stage": "unknown",
+            "count": 5,
+            "date": "2026-12-08"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.12.0",
+            "operation": "protect",
+            "stage": "manifest",
+            "count": 1,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-10",
+            "app_version": "1.5.0",
+            "operation": "protect",
+            "stage": "manifest",
+            "count": 3,
+            "date": "2026-12-10"
+          },
+          {
+            "usage_date": "2026-12-11",
+            "app_version": "1.7.0",
+            "operation": "protect",
+            "stage": "manifest",
+            "count": 4,
+            "date": "2026-12-11"
+          },
+          {
+            "usage_date": "2026-12-11",
+            "app_version": "1.7.0",
+            "operation": "sign",
+            "stage": "execute",
+            "count": 1,
+            "date": "2026-12-11"
+          },
+          {
+            "usage_date": "2026-12-12",
+            "app_version": "1.7.0",
+            "operation": "protect",
+            "stage": "dex_runtime",
+            "count": 1,
+            "date": "2026-12-12"
+          },
+          {
+            "usage_date": "2026-12-15",
+            "app_version": "1.5.0",
+            "operation": "protect",
+            "stage": "manifest",
+            "count": 2,
+            "date": "2026-12-15"
+          }
+        ],
+        "failure_reason_breakdown_available": true,
+        "failure_reason_breakdown": [
+          {
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "usage_date": "2026-12-02",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "count": 2,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "usage_date": "2026-12-02",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "TOOL_NOT_FOUND",
+            "count": 3,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "usage_date": "2026-12-02",
+            "flow": "protect",
+            "operation": "protect",
+            "stage": "dex_runtime",
+            "code": "UNKNOWN",
+            "count": 1,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "usage_date": "2026-12-02",
+            "flow": "protect",
+            "operation": "protect",
+            "stage": "manifest",
+            "code": "UNKNOWN",
+            "count": 8,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-02",
+            "classifier_version": 1,
+            "usage_date": "2026-12-02",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "UNKNOWN",
+            "count": 8,
+            "app_version": "1.5.0"
+          },
+          {
+            "date": "2026-12-03",
+            "classifier_version": 1,
+            "usage_date": "2026-12-03",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "count": 1,
+            "app_version": "1.11.0"
+          },
+          {
+            "date": "2026-12-03",
+            "classifier_version": 1,
+            "usage_date": "2026-12-03",
+            "flow": "sign",
+            "operation": "sign",
+            "stage": "execute",
+            "code": "TOOL_OUTPUT_ENCODING_INVALID",
+            "count": 1,
+            "app_version": "1.11.0"
+          },
+          {
+            "date": "2026-12-04",
+            "classifier_version": 1,
+            "usage_date": "2026-12-04",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "count": 1,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-07",
+            "classifier_version": 1,
+            "usage_date": "2026-12-07",
+            "flow": "protect",
+            "operation": "protect",
+            "stage": "manifest",
+            "code": "APK_REPACK_FAILED",
+            "count": 2,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-07",
+            "classifier_version": 1,
+            "usage_date": "2026-12-07",
+            "flow": "protect_with_sign",
+            "operation": "protect",
+            "stage": "manifest",
+            "code": "TOOL_PROCESS_FAILED",
+            "count": 3,
+            "app_version": "1.5.0"
+          },
+          {
+            "date": "2026-12-08",
+            "classifier_version": 1,
+            "usage_date": "2026-12-08",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "TOOL_NOT_FOUND",
+            "count": 2,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-08",
+            "classifier_version": 1,
+            "usage_date": "2026-12-08",
+            "flow": "protect_with_sign",
+            "operation": "protect",
+            "stage": "unknown",
+            "code": "UNKNOWN",
+            "count": 5,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-09",
+            "classifier_version": 1,
+            "usage_date": "2026-12-09",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "count": 1,
+            "app_version": "1.7.0"
+          },
+          {
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "flow": "protect",
+            "operation": "protect",
+            "stage": "manifest",
+            "code": "APK_REPACK_FAILED",
+            "count": 1,
+            "app_version": "1.12.0"
+          },
+          {
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEYSTORE_FORMAT_INVALID",
+            "count": 6,
+            "app_version": "1.5.0"
+          },
+          {
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "count": 6,
+            "app_version": "1.5.0"
+          },
+          {
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "flow": "protect",
+            "operation": "protect",
+            "stage": "manifest",
+            "code": "TOOL_PROCESS_FAILED",
+            "count": 1,
+            "app_version": "1.5.0"
+          },
+          {
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "flow": "protect_with_sign",
+            "operation": "protect",
+            "stage": "manifest",
+            "code": "TOOL_PROCESS_FAILED",
+            "count": 2,
+            "app_version": "1.5.0"
+          },
+          {
+            "date": "2026-12-10",
+            "classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEY_ALIAS_NOT_FOUND",
+            "count": 1,
+            "app_version": "1.7.0"
+          },
+          {
+            "date": "2026-12-11",
+            "classifier_version": 1,
+            "usage_date": "2026-12-11",
+            "flow": "protect",
+            "operation": "protect",
+            "stage": "manifest",
+            "code": "APK_REPACK_FAILED",
+            "count": 4,
+            "app_version": "1.7.0"
+          },
+          {
+            "date": "2026-12-11",
+            "classifier_version": 1,
+            "usage_date": "2026-12-11",
+            "flow": "sign",
+            "operation": "sign",
+            "stage": "execute",
+            "code": "TOOL_PROCESS_FAILED",
+            "count": 1,
+            "app_version": "1.7.0"
+          },
+          {
+            "date": "2026-12-12",
+            "classifier_version": 1,
+            "usage_date": "2026-12-12",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEYSTORE_PASSWORD_INVALID",
+            "count": 8,
+            "app_version": "1.7.0"
+          },
+          {
+            "date": "2026-12-12",
+            "classifier_version": 1,
+            "usage_date": "2026-12-12",
+            "flow": "protect_with_sign",
+            "operation": "protect",
+            "stage": "dex_runtime",
+            "code": "RUNTIME_INJECTION_FAILED",
+            "count": 1,
+            "app_version": "1.7.0"
+          },
+          {
+            "date": "2026-12-15",
+            "classifier_version": 1,
+            "usage_date": "2026-12-15",
+            "flow": "certificate",
+            "operation": "certificate",
+            "stage": "execute",
+            "code": "KEY_ALIAS_NOT_FOUND",
+            "count": 1,
+            "app_version": "1.5.0"
+          },
+          {
+            "date": "2026-12-15",
+            "classifier_version": 1,
+            "usage_date": "2026-12-15",
+            "flow": "protect_with_sign",
+            "operation": "protect",
+            "stage": "manifest",
+            "code": "TOOL_PROCESS_FAILED",
+            "count": 2,
+            "app_version": "1.5.0"
+          }
+        ],
+        "failure_classifier_coverage": [
+          {
+            "reporting_devices": 3,
+            "failure_count": 0,
+            "date": "2026-12-02",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-02",
+            "app_version": "1.11.0"
+          },
+          {
+            "reporting_devices": 4,
+            "failure_count": 9,
+            "date": "2026-12-02",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-02",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 4,
+            "failure_count": 0,
+            "date": "2026-12-02",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-02",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 4,
+            "failure_count": 1,
+            "date": "2026-12-03",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-03",
+            "app_version": "1.11.0"
+          },
+          {
+            "reporting_devices": 6,
+            "failure_count": 0,
+            "date": "2026-12-03",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-03",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-03",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-03",
+            "app_version": "1.3.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-03",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-03",
+            "app_version": "1.4.0-alpha.1"
+          },
+          {
+            "reporting_devices": 5,
+            "failure_count": 0,
+            "date": "2026-12-03",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-03",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 3,
+            "failure_count": 0,
+            "date": "2026-12-04",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-04",
+            "app_version": "1.11.0"
+          },
+          {
+            "reporting_devices": 9,
+            "failure_count": 0,
+            "date": "2026-12-04",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-04",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-04",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-04",
+            "app_version": "1.3.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-04",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-04",
+            "app_version": "1.4.0-alpha.1"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-04",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-04",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-05",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-05",
+            "app_version": "1.11.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-05",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-05",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-05",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-05",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 1,
+            "date": "2026-12-06",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-06",
+            "app_version": "1.3.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-06",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-06",
+            "app_version": "1.4.1"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-06",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-06",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-07",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-07",
+            "app_version": "1.11.0"
+          },
+          {
+            "reporting_devices": 6,
+            "failure_count": 2,
+            "date": "2026-12-07",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-07",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 5,
+            "failure_count": 3,
+            "date": "2026-12-07",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-07",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-07",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-07",
+            "app_version": "1.8.4"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-08",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-08",
+            "app_version": "1.10.1"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-08",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-08",
+            "app_version": "1.11.0"
+          },
+          {
+            "reporting_devices": 11,
+            "failure_count": 0,
+            "date": "2026-12-08",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-08",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-08",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-08",
+            "app_version": "1.3.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-08",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-08",
+            "app_version": "1.4.0-alpha.1"
+          },
+          {
+            "reporting_devices": 5,
+            "failure_count": 0,
+            "date": "2026-12-08",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-08",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 8,
+            "failure_count": 0,
+            "date": "2026-12-09",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-09",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 4,
+            "failure_count": 0,
+            "date": "2026-12-09",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-09",
+            "app_version": "1.12.1"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-09",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-09",
+            "app_version": "1.4.0-alpha.1"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-09",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-09",
+            "app_version": "1.4.1"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-09",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-09",
+            "app_version": "1.4.2"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-09",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-09",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 20,
+            "failure_count": 0,
+            "date": "2026-12-09",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-09",
+            "app_version": "1.7.0"
+          },
+          {
+            "reporting_devices": 6,
+            "failure_count": 1,
+            "date": "2026-12-10",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 5,
+            "failure_count": 0,
+            "date": "2026-12-10",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "app_version": "1.12.1"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-10",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-10",
+            "app_version": "1.3.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-10",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "app_version": "1.4.2"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-10",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "app_version": "1.4.3"
+          },
+          {
+            "reporting_devices": 6,
+            "failure_count": 3,
+            "date": "2026-12-10",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 5,
+            "failure_count": 0,
+            "date": "2026-12-10",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-10",
+            "app_version": "1.7.0"
+          },
+          {
+            "reporting_devices": 3,
+            "failure_count": 0,
+            "date": "2026-12-11",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-11",
+            "app_version": "1.12.1"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-11",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-11",
+            "app_version": "1.3.0"
+          },
+          {
+            "reporting_devices": 23,
+            "failure_count": 5,
+            "date": "2026-12-11",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-11",
+            "app_version": "1.7.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-12",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-12",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-12",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-12",
+            "app_version": "1.3.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-12",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-12",
+            "app_version": "1.4.1"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-12",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-12",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 16,
+            "failure_count": 1,
+            "date": "2026-12-12",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-12",
+            "app_version": "1.7.0"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-13",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-13",
+            "app_version": "1.12.1"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 1,
+            "date": "2026-12-13",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-13",
+            "app_version": "1.3.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-13",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-13",
+            "app_version": "1.4.1"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-13",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-13",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-14",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-14",
+            "app_version": "1.10.1"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-14",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-14",
+            "app_version": "1.12.0"
+          },
+          {
+            "reporting_devices": 7,
+            "failure_count": 0,
+            "date": "2026-12-14",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-14",
+            "app_version": "1.12.1"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-14",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-14",
+            "app_version": "1.4.1"
+          },
+          {
+            "reporting_devices": 8,
+            "failure_count": 0,
+            "date": "2026-12-14",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-14",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 3,
+            "failure_count": 0,
+            "date": "2026-12-15",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-15",
+            "app_version": "1.12.1"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-15",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-15",
+            "app_version": "1.12.2"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-15",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-15",
+            "app_version": "1.4.0"
+          },
+          {
+            "reporting_devices": 2,
+            "failure_count": 0,
+            "date": "2026-12-15",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-15",
+            "app_version": "1.4.2"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-15",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-15",
+            "app_version": "1.4.3"
+          },
+          {
+            "reporting_devices": 1,
+            "failure_count": 0,
+            "date": "2026-12-15",
+            "failure_classifier_version": null,
+            "usage_date": "2026-12-15",
+            "app_version": "1.5.0"
+          },
+          {
+            "reporting_devices": 8,
+            "failure_count": 2,
+            "date": "2026-12-15",
+            "failure_classifier_version": 1,
+            "usage_date": "2026-12-15",
+            "app_version": "1.5.0"
+          }
+        ]
+      },
+      "release_assets": [],
+      "totals": {
+        "downloads": 0,
+        "platform_downloads": {
+          "Windows": 0,
+          "macOS": 0,
+          "Linux": 0,
+          "其他": 0
+        }
+      }
     }
   ],
-  "updated_at": "2026-12-15T20:00:17.435056Z"
+  "updated_at": "2026-12-16T12:05:01.297152Z"
 }
