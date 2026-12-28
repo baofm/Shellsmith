@@ -5,6 +5,7 @@
 | 需要了解 | 文档 |
 |---|---|
 | GUI、证书、CLI、资源与界面选项 | [使用指南](usage.md) |
+| [工作台](workspace.md)（1.13.0 起） | [项目与队列](workspace.md#项目与队列) · [历史对比](workspace.md#历史对比) · [产物分析](workspace.md#产物分析) · [批量命令](workspace.md#接入渠道打包脚本) |
 | Android SO 加固、PSO4、强制纳入与逐库报告 | [SO 加固指南](native-so.md) |
 | MCP 工具及 Agent 接入 | [MCP](mcp.md) |
 | 开发环境、编译与 API 19 工具链 | [编译指南](ops/build.md) |
