@@ -19,7 +19,7 @@ A desktop GUI is available for Windows, macOS, and Linux, with Chinese and Engli
 
 > Use only with applications you own or are authorized to protect. Do not bypass third-party protections or use this tool for unauthorized purposes.
 
-**Quick navigation** · [Capabilities](#core-capabilities) · [Quick Start](#quick-start) · [SO Protection](#android-so-protection) · [CLI and MCP](#cli-and-mcp) · [Compatibility](#compatibility-and-limitations) · [Online Keys (BYOS)](#byos-out-of-package-keys) · [Security Scope](#how-it-works-and-security-scope) · [Documentation](#documentation-and-development)
+**Quick navigation** · [Capabilities](#core-capabilities) · [Quick Start](#quick-start) · [Workspace](#workspace) · [SO Protection](#android-so-protection) · [CLI and MCP](#cli-and-mcp) · [Compatibility](#compatibility-and-limitations) · [Online Keys (BYOS)](#byos-out-of-package-keys) · [Security Scope](#how-it-works-and-security-scope) · [Documentation](#documentation-and-development)
 
 ## Core Capabilities
 
@@ -29,6 +29,7 @@ A desktop GUI is available for Windows, macOS, and Linux, with Chinese and Engli
 - **iOS source protection:** modify an isolated working copy with Swift Confidential and freeRASP, then archive, export, and verify it with `xcodebuild`. The original project is left unchanged.
 - **Integrated signing:** import, create, and manage certificates; sign protected output automatically or sign an APK independently.
 - **Preflight checks and diagnostics:** inspect signatures, existing protection, system requirements, and ABIs; on failure, show a sanitized summary that can be previewed before submission.
+- **Workspace** lets you reuse channel settings, queue APK and AAB files, compare past runs and inspect artifacts.
 - **Reusable settings:** remember protection options and the certificate choice, customize output directory and filename, and freeze each task's configuration.
 - **Installation compatibility:** handle APK ZIP alignment and common native-library cases, with separate standard and Android 4.4 industrial modes.
 - **CLI and MCP** support local automation. MCP provides 16 tools over stdio for preflight checks, hardening, signing, APKS installation, report reading, and job control. See [CLI and MCP](#cli-and-mcp).
@@ -66,6 +67,18 @@ Signing status depends on how the package was produced:
 4. Review the output directory, filename, automatic signing certificate, and per-app sharing choice, then start protection.
 5. Test the signed output on target devices: installation, launch, core functionality, and upgrade installation.
 
+### Workspace
+
+In 1.13.0 and later, open **Workspace** in the sidebar. Use **Protect** for a single package or an iOS project.
+
+| Tab | How to use it |
+|---|---|
+| **Projects & queue** | Drop up to 200 existing APKs and AABs or choose a folder. Review channels, certificates and profiles, then select **Check & run**. Channel labels match saved settings without changing channels inside the packages. |
+| **Compare runs** | Select the baseline first, then a second run. Compare duration, size, method coverage and skip reasons. Export HTML or JSON. |
+| **Inspect** | Open an APK, AAB, SO file or library folder to check modules, ABIs, dependencies and 16 KB alignment. |
+
+Each batch writes `report.html` and `report.json` in its own output folder. The [Workspace guide (Chinese)](docs/workspace.md) covers queue controls, retries, AAB signing, `shield batch` and `shield inspect-artifact`.
+
 ### Android SO Protection
 
 In **Protect**, select a signed APK and set the protection profile to **Strict code protection (PVM2 required)**. Use the bundled PVM2 Packer and specify your application's class prefixes or a list of critical methods. This requires Java 17 or later. Shellsmith encrypts eligible function regions in the packaged `.so` files and decrypts them at runtime. If any ABI variant of a library lacks suitable function symbols or has incompatible relocations, Shellsmith skips the library across all ABIs. Review the protection log for encrypted and skipped libraries, then test JNI calls and app behavior on target devices.
@@ -74,7 +87,7 @@ For an AAB, select **Strict (PVM2 + PAS2 + PSO4)** under **AAB · Google Play**.
 
 APK repackaging preserves the original `android:extractNativeLibs` setting. When explicitly set to `false`, packaged `.so` files are stored uncompressed and aligned to 16 KB in the ZIP. Each library's ELF segments still need to meet the target device's alignment requirements. [Native library packaging](docs/design/internals.md#native-打包与任务别名)
 
-**Protection for standalone SO files and Android project `jniLibs` directories is in development** and is unavailable in the 1.11.0 release.
+Use **Workspace → Inspect** for read-only analysis of standalone SO files and `jniLibs` directories. SO protection applies to libraries packaged in APKs and AABs.
 
 ### iOS Quick Start
 
@@ -82,7 +95,7 @@ Install full Xcode on macOS, open **Protect → iOS**, select an `.xcodeproj` or
 
 ### Output and Signing
 
-Output defaults to the input APK's directory with a suggested filename; both can be changed before execution. Without automatic signing, sign the output with the original certificate.
+For a single APK, the suggested output is in the input directory. You can change the directory and filename before starting. Without automatic signing, sign the output with the original certificate.
 
 **Re-signing protected output with another certificate prevents startup.**
 
@@ -135,7 +148,6 @@ Call `shellsmith_version` to verify the connection and `shellsmith_check_apk` to
 - iOS requires source and legitimate signing access. Shellsmith does not inject into arbitrary IPAs, bypass signatures, or repackage third-party apps.
 - Compatibility mode does not lower the application's `minSdkVersion`.
 - Missing business libraries are not generated.
-- The GUI processes one APK or AAB at a time; no batch queue is provided.
 - Swift Confidential only processes Swift source. Objective-C projects can use RASP but get no literal protection, so do not supply `confidential.yml` for them.
 
 ### Requires Your Own Validation
@@ -260,6 +272,7 @@ The iOS balanced and strict profiles integrate freeRASP directly into the target
 | Topic | Documentation |
 |---|---|
 | GUI, certificates, configuration locations, and CLI | [Usage guide](docs/usage.md) |
+| Channel settings, batch queue, run comparison and artifact inspection | [Workspace guide](docs/workspace.md) |
 | MCP server and agent integration | [MCP server](docs/mcp.md) (Chinese) |
 | Installation and runtime problems | [Troubleshooting](docs/ops/troubleshooting.md) |
 | Source builds | [Build guide](docs/ops/build.md), [environment requirements](docs/ops/build.md#开发环境) |
@@ -268,7 +281,7 @@ The iOS balanced and strict profiles integrate freeRASP directly into the target
 | BYOS protocol, error codes, and test vectors | [BYOS HTTPS Key Service](docs/design/byos-key-server.md) |
 | BYOS authorization and revocation | [Protocol and validation scope](docs/design/byos-risk-events-v2.md) |
 
-`apps/shield-gui` is the Tauri desktop frontend for hardening, signing, certificate management, and settings. `tools/stats-worker` provides JSON endpoints for maintenance statistics, error reports, and feedback. See the [desktop architecture](docs/design/internals.md#模块与桌面接线) and [maintenance statistics guide](docs/ops/telemetry.md#维护统计).
+`apps/shield-gui` is the Tauri desktop frontend for Workspace, hardening, signing, certificate management, settings and app information. `tools/stats-worker` provides JSON endpoints for maintenance statistics, error reports, and feedback. See the [desktop architecture](docs/design/internals.md#模块与桌面接线) and [maintenance statistics guide](docs/ops/telemetry.md#维护统计).
 
 Local `make release` / `scripts/release-cli.sh` CLI packages include both `shield` and `shellsmith-mcp`. Run `make build-stub` first, then `make build-cli` or `make build-gui`.
 

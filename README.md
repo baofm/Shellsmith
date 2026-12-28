@@ -21,7 +21,7 @@ Android 侧提供 APK/AAB 的 DEX 加密、证书绑定、PVM2 方法虚拟化�
 
 > 仅用于保护你拥有合法权利的 Android 与 iOS 应用，请勿用于绕过第三方保护或其他未授权场景。
 
-**快速导航** · [核心能力](#核心能力) · [快速开始](#快速开始) · [SO 加固](#android-so-加固) · [CLI 与 MCP](#cli-与-mcp) · [兼容性](#兼容性与限制) · [在线密钥（BYOS）](#byos-包外密钥) · [安全边界](#工作原理与安全边界) · [文档](#文档与开发)
+**快速导航** · [核心能力](#核心能力) · [快速开始](#快速开始) · [工作台](#工作台) · [SO 加固](#android-so-加固) · [CLI 与 MCP](#cli-与-mcp) · [兼容性](#兼容性与限制) · [在线密钥（BYOS）](#byos-包外密钥) · [安全边界](#工作原理与安全边界) · [文档](#文档与开发)
 
 ## 核心能力
 
@@ -29,6 +29,7 @@ Android 侧提供 APK/AAB 的 DEX 加密、证书绑定、PVM2 方法虚拟化�
 - **Android 代码保护**：加密业务 DEX 并绑定原签名证书；支持 PVM2 方法虚拟化、基础反调试和可选的严格保护；重新打包、对齐并按需签名。
 - **Android SO 加固**在严格保护模式下加密 APK/AAB 内符合条件的业务 `.so` 函数区域。见 [Android SO 加固](#android-so-加固)。
 - **iOS 源码保护**：在独立工作副本中接入 Swift Confidential 与 freeRASP，再用 `xcodebuild` 完成 Archive、导出和签名验证，原工程不被修改。
+- **工作台**支持按项目和渠道复用配置，批量加固 APK 和 AAB，对比历史任务并分析产物。
 - **加固签名一体化**：导入、新建和管理证书；加固后自动签名，也可独立签名。
 - **加固前检查与失败诊断**：检查签名、已有加固、系统要求、ABI 等兼容信号；失败时给出脱敏诊断摘要，可预览后确认发送。
 - **少重复配置**：记住常用加固选项和证书选择，支持自定义输出目录与文件名，任务开始后固定本次配置。
@@ -68,6 +69,18 @@ Android 侧提供 APK/AAB 的 DEX 加密、证书绑定、PVM2 方法虚拟化�
 4. 确认输出目录、文件名和自动签名证书，按需调整当前应用的分享选择，再开始加固。
 5. 在目标设备验证安装、启动、主要业务功能和覆盖升级。
 
+### 工作台
+
+从 1.13.0 起，选择侧边栏的 **工作台**。单包加固和 iOS 工程仍从 **加固** 进入。
+
+| 标签页 | 常用操作 |
+|---|---|
+| **项目与队列** | 拖入已打好的渠道包或选择目录，核对渠道、证书和策略，点击「预检并批量加固」。单批最多 200 个 APK/AAB，渠道名只用于匹配配置，包内渠道标识保持不变 |
+| **历史对比** | 先勾选基线，再选另一条任务，比较耗时、体积、方法覆盖率与跳过原因，导出 HTML 或 JSON |
+| **产物分析** | 打开 APK、AAB、单个 SO 或库目录，检查模块、ABI、依赖和 16 KB 对齐情况 |
+
+每批使用独立目录，完成后查看 `report.html` 和 `report.json`。目录导入、暂停与重试、AAB 签名设置以及 `shield batch` 和 `shield inspect-artifact` 示例见[工作台指南](docs/workspace.md)。
+
 ### Android SO 加固
 
 在 **加固** 页面选择已签名 APK，将保护级别设为 **严格代码保护（需 PVM2）**，使用内置 Packer 并填写自有业务类前缀或关键方法清单。需要 Java 17+。符合条件的业务 `.so` 会执行 PSO4 函数区域加密，运行时校验后解密加载；同名库按全部 ABI 一起保护或跳过。
@@ -84,7 +97,7 @@ APK 重打包会保留原有 `android:extractNativeLibs` 设置。显式设为 `
 
 ### 输出与签名
 
-输出默认位于原 APK 同目录，并自动建议文件名，执行前可修改。不启用自动签名时，产物仍需使用原证书签名才能安装运行。
+单包加固的输出默认位于原 APK 同目录，并自动建议文件名，执行前可修改。不启用自动签名时，产物仍需使用原证书签名才能安装运行。
 
 **加固产物与原证书绑定，换证书重签会导致应用无法启动。**
 
@@ -137,7 +150,6 @@ xattr -rd com.apple.quarantine /Applications/Shellsmith.app
 - iOS 需要源码和合法签名权限，不对任意 IPA 注入、绕过签名或重打包。
 - 兼容模式不会降低原应用的 `minSdkVersion`。
 - 不会为缺失架构生成业务库。
-- GUI 一次处理一个 APK 或 AAB，暂不提供批量队列。
 - Swift Confidential 仅处理 Swift 源码；Objective-C 工程可接入 RASP，但不做字符串保护，请勿提供 `confidential.yml`。
 - BYOS 不回退到离线密钥；Android DEXB 取钥失败不能启动业务，显式资源授权失败不能读取对应资源。
 
@@ -267,6 +279,7 @@ iOS balanced/strict 会让目标应用直接集成 freeRASP；其 `watcherMail`�
 | 需要了解 | 文档 |
 |---|---|
 | GUI 操作、签名证书、配置位置、CLI 用法 | [使用指南](docs/usage.md) |
+| 渠道配置、批量队列、历史对比、产物分析 | [工作台与交付验证](docs/workspace.md) |
 | MCP Server、Agent 集成与工具清单 | [MCP Server](docs/mcp.md) |
 | 安装与运行问题 | [本地排障](docs/ops/troubleshooting.md) |
 | 从源码编译 | [构建指南](docs/ops/build.md)、[环境要求](docs/ops/build.md#开发环境) |
@@ -275,7 +288,7 @@ iOS balanced/strict 会让目标应用直接集成 freeRASP；其 `watcherMail`�
 | BYOS 接入协议、错误码与测试向量 | [BYOS HTTPS 密钥服务](docs/design/byos-key-server.md) |
 | BYOS 授权与风险撤销 | [协议与验证边界](docs/design/byos-risk-events-v2.md) |
 
-`apps/shield-gui` 是由 Tauri 承载的桌面前端，提供加固、签名、证书和设置界面。`tools/stats-worker` 提供维护统计、错误报告和用户反馈的 JSON 接口。参见[桌面架构](docs/design/internals.md#模块与桌面接线)和[项目维护统计](docs/ops/telemetry.md#维护统计)。
+`apps/shield-gui` 是由 Tauri 承载的桌面前端，提供工作台、加固、签名、证书、设置和关于页面。`tools/stats-worker` 提供维护统计、错误报告和用户反馈的 JSON 接口。参见[桌面架构](docs/design/internals.md#模块与桌面接线)和[项目维护统计](docs/ops/telemetry.md#维护统计)。
 
 `make release` / `scripts/release-cli.sh` 生成的本地 CLI 包包含 `shield` 和 `shellsmith-mcp`。构建顺序为先 `make build-stub`，再 `make build-cli` 或 `make build-gui`。完整依赖与平台步骤见构建指南。
 

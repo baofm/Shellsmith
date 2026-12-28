@@ -222,7 +222,7 @@ exec /opt/Shellsmith/bin/shellsmith-mcp --allow-root "$HOME/projects"
 
 ## 与 GUI 能力边界
 
-MCP 暴露的是当前 `origin/main` 的 CLI 能力。以下 GUI 专属能力不暴露：
+MCP 的可用操作以本文的工具清单为准。要批量处理渠道包或独立分析产物，请使用[桌面工作台](workspace.md)或直接调用 CLI 的 `shield batch` 和 `shield inspect-artifact`。MCP 不提供以下桌面功能。
 
 - 证书数据库与 GUI 证书管理
 - 应用设置、主题、语言
