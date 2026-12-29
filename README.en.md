@@ -46,7 +46,7 @@ Download a stable desktop installer from [GitHub Releases](https://github.com/ka
 |---|---|
 | Windows | `Shellsmith_x.y.z_windows_x64_setup.exe` |
 | macOS | `Shellsmith_x.y.z_macos_universal.dmg` |
-| Linux | `Shellsmith_x.y.z_linux_amd64.AppImage` or `.deb` |
+| Linux | `Shellsmith_x.y.z_x86_64.AppImage` or `.deb` |
 
 ### Requirements
 

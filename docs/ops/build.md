@@ -215,7 +215,7 @@ Shellsmith-x.y.z/
 
 | 平台 | 产物 |
 |------|------|
-| Linux（Tauri） | `Shellsmith_x.y.z_linux_amd64.AppImage`、`Shellsmith_x.y.z_linux_amd64.deb` |
+| Linux（Tauri） | `Shellsmith_x.y.z_x86_64.AppImage`、`Shellsmith_x.y.z_linux_amd64.deb` |
 | macOS（Tauri） | `Shellsmith_x.y.z_macos_universal.dmg` |
 | Windows | `Shellsmith_x.y.z_windows_x64_setup.exe` |
 

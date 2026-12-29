@@ -16,7 +16,7 @@ class UpdateManifestTests(unittest.TestCase):
             signatures = Path(directory)
             assets = []
             names = [f"Shellsmith_{version}_{suffix}" for suffix in (
-                "macos_universal.app.tar.gz", "windows_x64_setup.exe", "linux_amd64.AppImage",
+                "macos_universal.app.tar.gz", "windows_x64_setup.exe", "x86_64.AppImage",
             )]
             # 结构测试使用假签名，不替代客户端公钥验签。
             signature = base64.b64encode(
@@ -29,6 +29,7 @@ class UpdateManifestTests(unittest.TestCase):
                                    "url": f"https://github.com/kairowan/Shellsmith/releases/download/v{version}/{filename}"})
             manifest = generate_manifest(version, assets, signatures, "更新说明")
             self.assertEqual(len(manifest["platforms"]), 4)
+            self.assertTrue(manifest["platforms"]["linux-x86_64"]["url"].endswith(f"/Shellsmith_{version}_x86_64.AppImage"))
             self.assertEqual(manifest["platforms"]["darwin-aarch64"], manifest["platforms"]["darwin-x86_64"])
             self.assertEqual(manifest["platforms"]["linux-x86_64"]["signature"], signature)
             draft_assets = copy.deepcopy(assets)

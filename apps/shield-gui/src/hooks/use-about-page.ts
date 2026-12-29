@@ -9,7 +9,7 @@ type AppInfo = {
 };
 
 const defaultAppInfo: AppInfo = {
-  version: "1.13.0",
+  version: "1.13.1",
   git_hash: "dev",
   build_date: "unknown",
 };

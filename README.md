@@ -48,7 +48,7 @@ Android 侧提供 APK/AAB 的 DEX 加密、证书绑定、PVM2 方法虚拟化�
 |---|---|
 | Windows | `Shellsmith_x.y.z_windows_x64_setup.exe` |
 | macOS | `Shellsmith_x.y.z_macos_universal.dmg` |
-| Linux | `Shellsmith_x.y.z_linux_amd64.AppImage` 或 `.deb` |
+| Linux | `Shellsmith_x.y.z_x86_64.AppImage` 或 `.deb` |
 
 ### 环境要求
 

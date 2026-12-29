@@ -150,6 +150,7 @@ jobs:
             libssl-dev \
             pkg-config \
             patchelf \
+            squashfs-tools \
             libfuse2
 
       - name: 配置 Android SDK / NDK
