@@ -226,7 +226,7 @@ Shellsmith-x.y.z/
 
 | 平台 | 产物 | 说明 |
 |------|------|------|
-| Linux（Tauri） | `Shellsmith_x.y.z_linux_amd64.AppImage` | 免安装，直接运行 |
+| Linux（Tauri） | `Shellsmith_x.y.z_x86_64.AppImage` | 免安装，直接运行 |
 | Linux（Tauri） | `Shellsmith_x.y.z_linux_amd64.deb` | Debian/Ubuntu 安装包 |
 | macOS（Tauri） | `Shellsmith_x.y.z_macos_aarch64.dmg` / `Shellsmith_x.y.z_macos_universal.dmg` | Tauri 版 |
 | Windows | `Shellsmith_x.y.z_windows_x64_setup.exe` | NSIS 安装包 |
@@ -368,7 +368,7 @@ Rust 单元测试可以覆盖暂存提交和恢复逻辑；Windows 文件占用�
 
 | 平台 | 产物文件 |
 |------|----------|
-| Linux（Tauri） | `Shellsmith_X.Y.Z_linux_amd64.AppImage`、`Shellsmith_X.Y.Z_linux_amd64.deb`、`linux-tauri-checksums-sha256.txt` |
+| Linux（Tauri） | `Shellsmith_X.Y.Z_x86_64.AppImage`、`Shellsmith_X.Y.Z_linux_amd64.deb`、`linux-tauri-checksums-sha256.txt` |
 | macOS（Tauri） | `Shellsmith_X.Y.Z_macos_universal.dmg`、`macos-tauri-checksums-sha256.txt` |
 | Windows | `Shellsmith_X.Y.Z_windows_x64_setup.exe`、`windows-checksums-sha256.txt` |
 

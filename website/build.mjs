@@ -119,7 +119,7 @@ export async function build() {
     LAB_ACTIVE: '', BASE: base, VERSION: escape(version), YEAR: new Date().getUTCFullYear(),
     ASSET_VERSION: createHash('sha256').update(Buffer.concat(assets)).digest('hex').slice(0, 12),
     DOWNLOAD_MAC: download('_macos_universal.dmg'), DOWNLOAD_WINDOWS: download('_windows_x64_setup.exe'),
-    DOWNLOAD_LINUX: download('_linux_amd64.AppImage'), DOWNLOAD_DEB: download('_linux_amd64.deb'),
+    DOWNLOAD_LINUX: download('.AppImage'), DOWNLOAD_DEB: download('_linux_amd64.deb'),
   };
   const fill = (template, values) => template.replace(/\{\{([A-Z_]+)\}\}/g, (_, key) => {
     if (!(key in values)) throw new Error('缺少页面字段：' + key);

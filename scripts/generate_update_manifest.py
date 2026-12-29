@@ -19,7 +19,7 @@ def generate_manifest(version, assets, signatures, notes, *, draft_tag=None):
         "darwin-aarch64": f"{prefix}_macos_universal.app.tar.gz",
         "darwin-x86_64": f"{prefix}_macos_universal.app.tar.gz",
         "windows-x86_64": f"{prefix}_windows_x64_setup.exe",
-        "linux-x86_64": f"{prefix}_linux_amd64.AppImage",
+        "linux-x86_64": f"{prefix}_x86_64.AppImage",
     }
     by_name = {asset["name"]: asset for asset in assets}
     platforms = {}

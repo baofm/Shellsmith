@@ -9,7 +9,7 @@
 # 前置要求（Ubuntu 22.04 推荐）:
 #   rustup target add x86_64-unknown-linux-musl
 #   sudo apt install musl-tools libwebkit2gtk-4.1-dev libgtk-3-dev \
-#     libayatana-appindicator3-dev libssl-dev
+#     libayatana-appindicator3-dev libssl-dev squashfs-tools
 #   cargo install cargo-deb
 #
 # 注意: shield-stub 的 resources.zip 将在构建过程中实时生成
@@ -124,7 +124,7 @@ build_gui() {
   cd "$ROOT/apps/shield-gui"
 
   npm ci
-  cargo tauri build --bundles appimage,deb
+  bash "$SCRIPT_DIR/build-linux-gui.sh"
 
   success "GUI 构建完成"
 }
@@ -245,7 +245,7 @@ collect_gui() {
   local APPIMAGE
   APPIMAGE=$(find "$TAURI_TARGET/appimage" -name "*.AppImage" 2>/dev/null | head -n 1)
   if [[ -n "$APPIMAGE" ]]; then
-    local APPIMAGE_OUT="Shellsmith_${VERSION}_linux_amd64.AppImage"
+    local APPIMAGE_OUT="Shellsmith_${VERSION}_x86_64.AppImage"
     cp "$APPIMAGE" "$DIST_DIR/gui-appimage/$APPIMAGE_OUT"
     cp "$APPIMAGE.sig" "$DIST_DIR/gui-appimage/$APPIMAGE_OUT.sig"
     success "AppImage → $APPIMAGE_OUT"
